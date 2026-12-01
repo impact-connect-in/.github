@@ -11,7 +11,7 @@
 
 ## 💚 Our goal
 
-**Give every small Indian nonprofit the same good tools as a big one. For free.**
+**Give every Indian nonprofit the same good tools as the biggest ones. For free.**
 
 ## 🧰 Our tools
 
