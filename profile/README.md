@@ -21,7 +21,7 @@
 | 📝 | **Nonprofit Forms** | Enquiry, volunteer and beneficiary forms. No spam, no trackers | [WordPress.org](https://wordpress.org/plugins/nonprofit-forms/) · [Code](https://github.com/impact-connect-in/nonprofit-forms-wp) |
 | 💚 | **Donations** | Donate by UPI straight to the NGO bank | [WordPress.org](https://wordpress.org/plugins/impact-connect-nonprofits-donation/) · [Code](https://github.com/impact-connect-in/nonprofit-donations-wp) |
 | 🎙️ | **Galpu** | Ask by voice. Hear grants and fellowships | Prototype · [Code](https://github.com/impact-connect-in/galpu-voice-finder) |
-| 🧑‍🎓 | **Intern Portal** | Interns, colleges and certificates | Coming soon |
+| 🧑‍🎓 | **Intern Portal** | Interns, colleges and certificates | [WordPress.org](https://wordpress.org/plugins/impact-connect-intern-portal/) · [Code](https://github.com/impact-connect-in/open-intern-portal) |
 | 📡 | **Status Page** | Know when your site is down | [Open](https://github.com/silasantosh/status) |
 
 ## 🚀 Start in 3 steps
