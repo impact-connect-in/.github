@@ -22,6 +22,7 @@
 | 💚 | **Donations** | Donate by UPI straight to the NGO bank | [WordPress.org](https://wordpress.org/plugins/impact-connect-nonprofits-donation/) · [Code](https://github.com/impact-connect-in/nonprofit-donations-wp) |
 | 🎙️ | **Galpu** | Ask by voice. Hear grants and fellowships | Prototype · [Code](https://github.com/impact-connect-in/galpu-voice-finder) |
 | 🧑‍🎓 | **Intern Portal** | Interns, colleges and certificates | [WordPress.org](https://wordpress.org/plugins/impact-connect-intern-portal/) · [Code](https://github.com/impact-connect-in/open-intern-portal) |
+| 🤖 | **Nonprofit Website Vibe Coding** | Build or fix your NGO website with AI help. Free checklist and ready prompts. GPL v3 | [Code](https://github.com/impact-connect-in/nonprofit-website-vibe-coding) |
 | 📡 | **Status Page** | Know when your site is down | [Open](https://github.com/silasantosh/status) |
 
 ## 🚀 Start in 3 steps
